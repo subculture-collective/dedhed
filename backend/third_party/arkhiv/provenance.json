@@ -5,7 +5,9 @@
   "files": {
     "client.go": {
       "source_path": "backend/internal/source/internetarchive/client.go",
-      "sha256": "57c5fd310f818f444d5bc45f83fc7d8cb4817df02e7871ad6b984f8afefd8b43"
+      "sha256": "c18f80fd0f7516b3df632f3e8663439a3b009ac6837eeb1cdab7dad390a75ebd",
+      "upstream_sha256": "57c5fd310f818f444d5bc45f83fc7d8cb4817df02e7871ad6b984f8afefd8b43",
+      "local_change": "UserAgent names Dedhed and links to it"
     },
     "client_test.go": {
       "source_path": "backend/internal/source/internetarchive/client_test.go",

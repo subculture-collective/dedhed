@@ -182,3 +182,4 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 var(--space-5) 160px; }
 .listening-focus .masthead, .listening-focus .intro, .listening-focus .today, .listening-focus .library-head, .listening-focus .columns > div, .listening-focus .viewer-preferences, .listening-focus .footer { display: none; }
 .listening-focus .columns { grid-template-columns: minmax(0,1fr); }
 @media (max-width:720px) { .deck .inner { gap: 8px; } .volume { width: 100px; } main { padding-bottom: 260px; } .deck .share-controls a { font-size: 12px; } }
+.intro blockquote { margin: 0; }

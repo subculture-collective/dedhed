@@ -70,7 +70,7 @@ def acquire(recording, review, root, total_cap=1024 * 1024 * 1024, file_cap=250 
                 url = 'https://archive.org/download/' + urllib.parse.quote(item, safe='') + '/' + urllib.parse.quote(name, safe='')
                 for attempt in range(4):
                     start = part.stat().st_size if part.exists() else 0
-                    req = urllib.request.Request(url, headers={'User-Agent': 'Dedhed/0.1 (bounded private music pilot)', 'Accept-Encoding': 'identity', **({'Range': f'bytes={start}-'} if start else {})})
+                    req = urllib.request.Request(url, headers={'User-Agent': 'Dedhed/0.1 (recording acquisition; +https://dedhed.subcult.tv)', 'Accept-Encoding': 'identity', **({'Range': f'bytes={start}-'} if start else {})})
                     try:
                         with opener.open(req, timeout=40) as response:
                             resume = start > 0 and response.status == 206

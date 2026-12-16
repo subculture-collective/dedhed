@@ -210,7 +210,14 @@ export default function App() {
       <footer className="footer">Labelled in pencil where we weren&apos;t sure.<span>Source credits stay with every tape.</span></footer>
       {import.meta.env.VITE_DEDHED_AUDIENCE === 'public' && <section aria-label="Trading policy" className="intro">
         <div><h2>Keep the tapes free.</h2><p>This is a free, noncommercial audience-recording library. No advertising, paid access, sale of listener data, or commercial promotion funds this site. Copyright belongs to the performers, writers and publishers. We respect their rights and remove access when permission is withdrawn.</p>
-        <p>Taper and transfer credits stay with each recording. The band can withdraw permission for noncommercial digital exchange. Read the <a href="https://archive.org/details/GratefulDead">Grateful Dead trading notice</a> and <a href="https://archivesupport.zendesk.com/hc/en-us/articles/360014759692-Rights">Internet Archive policy</a>. For a correction or removal, contact <a href="mailto:info@subcult.tv">info@subcult.tv</a>.</p></div>
+        <p>Taper and transfer credits stay with each recording. The band can withdraw permission for noncommercial digital exchange. Read the <a href="https://archive.org/details/GratefulDead">Grateful Dead trading notice</a> and <a href="https://archivesupport.zendesk.com/hc/en-us/articles/360014759692-Rights">Internet Archive policy</a>. For a correction or removal, contact <a href="mailto:info@subcult.tv">info@subcult.tv</a>.</p>
+        <p>Dedhed is an independent project. It isn’t run or endorsed by the Grateful Dead, the tapers or the Internet Archive. It is <a href="https://subcult.tv">a SUBCULT project</a>.</p></div>
+        <blockquote cite="https://archive.org/details/GratefulDead"><p><strong>The Grateful Dead’s statement to sites that share their music</strong></p>
+          <p>No commercial gain may be sought by websites offering digital files of our music, whether through advertising, exploiting databases compiled from their traffic, or any other means.</p>
+          <p>All participants in such digital exchange acknowledge and respect the copyrights of the performers, writers and publishers of the music.</p>
+          <p>This notice should be clearly posted on all sites engaged in this activity.</p>
+          <p>We reserve the ability to withdraw our sanction of non-commercial digital music should circumstances arise that compromise our ability to protect and steward the integrity of our work.</p>
+        </blockquote>
       </section>}
     </main>
 
