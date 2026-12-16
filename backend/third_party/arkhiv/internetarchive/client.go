@@ -14,7 +14,7 @@ import (
 	"time"
 )
 
-const UserAgent = "Arkhiv/0.1 (archive pilot; gpt-6.1-sol)"
+const UserAgent = "Arkhiv/0.1 (Dedhed catalog; +https://dedhed.subcult.tv)"
 
 type File struct {
 	Name    string `json:"name"`
