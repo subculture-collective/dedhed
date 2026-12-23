@@ -1,4 +1,4 @@
-# Dedicated public audio core on Almaz; legacy database and API retained for rollback.
+# Dedicated public audio core on the production server; legacy database and API retained for rollback.
 # Runtime credentials and reviewed media are host-owned and never committed.
 services:
   db:

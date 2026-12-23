@@ -8,7 +8,7 @@ browser mode-switching walkthrough have not been verified.
 
 ## Runtime and source identity
 
-- Host: Kvant. Checkout: `/home/onnwee/Work/Subcult/dedhed`.
+- Host: the development host. Checkout: `~/Work/Subcult/dedhed`.
 - Private web: `http://127.0.0.1:18577`; API: `127.0.0.1:18578`.
 - Current backend revision: `e7ecd7972c56db12435aba4a618309fff97adf33`.
   Binary SHA-256: `6bae6b98ff88e4da3466f2f63465976aba56344b5475bf855162cc8b2b124235`.
@@ -124,7 +124,7 @@ Two independent API clients returned identical programs with offsets 0.00318 sec
 apart; this checks server consistency, not browser synchronization.
 
 The initial backup contains 59 hashed files and a matching PostgreSQL dump. It was
-copied to `nuc:/home/onnwee/backups/dedhed/private-pilot-20261002/` and every hash
+copied to `~/backups/dedhed/private-pilot-20261002/` on the backup host and every hash
 was verified on that independent host. A fresh restore to
 `~/.local/share/dedhed/restore-20261002` and the separate
 `dedhed-restore-20261002` container exactly matched the initial database: ten
@@ -132,8 +132,8 @@ recordings, ten snapshots, editorial/media state, and all 12 schedule programs.
 The restored API at `127.0.0.1:18580` returned readiness, station state, and the
 same 1,024-byte audio Range response with HTTP 206. A seek into the final song also decoded 15 seconds successfully from the restored
 API, without decoder diagnostics. This is not a restored browser audition. A newer 90-file comparison backup includes both recordings and the
-eleventh metadata snapshot; all 90 files passed their hash audit on NUC. That snapshot was fetched back from
-NUC and restored to `~/.local/share/dedhed/restore-comparison-20261002` and a new
+eleventh metadata snapshot; all 90 files passed their hash audit on the backup host. That snapshot was fetched back from
+the backup host and restored to `~/.local/share/dedhed/restore-comparison-20261002` and a new
 `dedhed-restore-comparison-20261002` database. All eleven records/snapshots, both
 publication decisions, editorial/media state, and the complete schedule matched
 the primary. The separate restored API at `127.0.0.1:18581` used backend revision
@@ -144,8 +144,8 @@ their storage and volumes are retained.
 A final 101-file backup includes the completed decoder/observer results, resource
 measurements, runtime promotion and rollback receipts, both recordings, and the
 database dump. It is retained locally and at
-`nuc:/home/onnwee/backups/dedhed/private-pilot-20261002-final/`; all 101 SHA-256
-hashes passed a fresh audit on NUC. The earlier 90-file backup was the one fetched
+`~/backups/dedhed/private-pilot-20261002-final/` on the backup host; all 101 SHA-256
+hashes passed a fresh audit on the backup host. The earlier 90-file backup was the one fetched
 back and restored. The final backup adds receipts and is not a second restore trial.
 
 Recovery does not replace active listeners. Use the [private runbook](../runbooks/private-pilot.md)

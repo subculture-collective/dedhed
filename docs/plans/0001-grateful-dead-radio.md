@@ -30,7 +30,7 @@ can follow after one dependable concert playback path.
 
 ## Current Arkhiv evidence
 
-Inspected local source: `/home/onnwee/Work/Subcult/arkhiv-politik`, remote
+Inspected local source: `~/Work/Subcult/arkhiv-politik`, remote
 `https://git.subcult.tv/subculture-collective/arkhiv.git`, HEAD `5ad2573`.
 There were uncommitted changes to ingestion and its tests during inspection;
 these were left untouched. This is local source evidence, not hosted CI or

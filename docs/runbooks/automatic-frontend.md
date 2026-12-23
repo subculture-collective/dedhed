@@ -5,7 +5,7 @@ with the run's disposable PostgreSQL 17 service, plus a job that builds and
 validates the deployable image without activating production. Main pushes and
 manual main dispatches run `.github/workflows/deploy.yml`, which joins the
 tailnet, publishes the exact frontend and existing API role image, then
-activates only the current public frontend on Almaz. The receiver deploys only
+activates only the current public frontend on the production server. The receiver deploys only
 the revision that Gitea's copy of `main` has reached, so the job waits for it.
 
 The image explicitly uses `VITE_DEDHED_AUDIENCE=public`, preserving the public
@@ -27,7 +27,7 @@ readiness. Retries reuse the accepted image and skip rebuilding/publication.
 
 GitHub stores `HOMELAB_DEPLOY_KEY`, pinned `HOMELAB_KNOWN_HOSTS`, and the
 Tailscale OAuth client in `TS_OAUTH_CLIENT_ID` and `TS_OAUTH_SECRET`; images go
-to GitHub Packages with the workflow token. Almaz accepts the key only from
+to GitHub Packages with the workflow token. The production server accepts the key only from
 tailnet addresses. The homelab operator owns the deployment key; rotate it by
 2027-02-03. Register and test the host profile before merge. Private receipts
 retain image IDs, diagnostics and rollback commands. After rollout, compare

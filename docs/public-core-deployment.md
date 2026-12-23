@@ -5,7 +5,7 @@ Arkhiv audio core. The frontend image and its API paths stay unchanged. This
 cutover adopts current Dedhed source's corrected venue/date filters and stricter
 validation, as selected by the owner; it does not reproduce those older live bugs.
 
-On Almaz, `/mnt/spektr/server/data/dedhed-core/compose.yml` is installed from
+On the production server, `$DATA_ROOT/dedhed-core/compose.yml` is installed from
 [the Compose recipe](../deploy/core-compose.yml). Its private database uses the
 owner role `core`; the public server uses only `arkhiv_reader`. Both media mounts
 are read-only. The copied originals live under `originals/`; the already reviewed
@@ -62,7 +62,7 @@ The imported timeline remains unchanged at cutover; the next scheduled renewal
 has the same deliberate refresh behavior as the legacy daily job.
 
 The shared 00:30 Central archive backup includes the dedicated Dedhed core
-database and copies it to NUC. The existing 00:45 Dedhed backup retains the legacy
+database and copies it to the backup host. The existing 00:45 Dedhed backup retains the legacy
 database and reviewed derivatives. Preserved originals and the original recovery
 checkpoint remain independently backed up. The receiver also runs
 [the pre-deployment backup](../deploy/core-predeploy-backup.sh).

@@ -4,7 +4,7 @@ Dedhed retains its cassette interface, reviewed tracks/sets, native backend and 
 
 ## Required verification
 
-Host: sputnik. Source: `/tmp/arkhiv-consumers/dedhed`. Base revision: `1b783e77a98c49b3b9404a4ed6c2e9c579df40ee`, with the viewer changes uncommitted during qualification. The isolated launcher used profile `dedhed` and an explicitly disposable PostgreSQL test service. The final full `make verify` run (session 36582) exited 0: Go vet/race/integration, seven Python checks, five frontend tests, build and pin checks. Hosted CI remains owner-waived during the Kvant outage.
+Host: the Linux workstation. Source: `/tmp/arkhiv-consumers/dedhed`. Base revision: `1b783e77a98c49b3b9404a4ed6c2e9c579df40ee`, with the viewer changes uncommitted during qualification. The isolated launcher used profile `dedhed` and an explicitly disposable PostgreSQL test service. The final full `make verify` run (session 36582) exited 0: Go vet/race/integration, seven Python checks, five frontend tests, build and pin checks. Hosted CI remains owner-waived during the development-host outage.
 
 Catalog regression uses 27 generated recordings to verify venue and original-date filtering before pagination, literal matching, invalid dates returning 400 and retention of unknown dates without bounds.
 
@@ -34,7 +34,7 @@ Full `make verify` passed in an isolated T3 snapshot for these exact dependency
 locks and core receipt. The print dump/restore checks used an explicitly
 disposable PostgreSQL 15 service matching the tools image's pg_dump client; the
 earlier PostgreSQL 17 client mismatch was a launcher failure, not a passing test.
-Hosted CI remains owner-waived during the Kvant outage.
+Hosted CI remains owner-waived during the development-host outage.
 
 ## Shared storage patch
 
