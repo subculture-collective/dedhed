@@ -179,7 +179,9 @@ main { max-width: 1240px; margin: 0 auto; padding: 0 var(--space-5) 160px; }
 .share-controls label, .share-controls input { max-width: 100%; }
 .deck-actions { max-width: 1240px; margin: 0 auto; padding: 8px var(--space-5) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .deck .share-controls { margin: 0; }
-.listening-focus .masthead, .listening-focus .intro, .listening-focus .today, .listening-focus .library-head, .listening-focus .columns > div, .listening-focus .viewer-preferences, .listening-focus .footer { display: none; }
+.listening-focus .masthead, .listening-focus .intro, .listening-focus .today, .listening-focus .library-head, .listening-focus .columns > div, .listening-focus .viewer-preferences, .listening-focus .donate, .listening-focus .footer { display: none; }
 .listening-focus .columns { grid-template-columns: minmax(0,1fr); }
 @media (max-width:720px) { .deck .inner { gap: 8px; } .volume { width: 100px; } main { padding-bottom: 260px; } .deck .share-controls a { font-size: 12px; } }
 .intro blockquote { margin: 0; }
+.donate { max-width: 65ch; margin-top: var(--space-7); }
+.donate .key { text-decoration: none; }
