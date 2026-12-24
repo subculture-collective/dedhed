@@ -17,4 +17,5 @@ use profile `dedhed`. Live acquisition is a bounded operator workflow outside
 isolated development networks. Do not modify other active previews or databases.
 
 Keep the Grateful Dead's statement and the removal contact visible. Link to subcult.tv,
-never to Patreon or the support page: the statement rules out commercial gain.
+never to Patreon or the support page: the statement rules out commercial gain. The
+Internet Archive donation link is fine, because none of that money goes to SUBCULT.

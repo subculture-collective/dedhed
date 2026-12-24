@@ -207,6 +207,11 @@ export default function App() {
       </section>
       </>}
       <FavoriteShelf favorites={favorites} scope="GratefulDead" resolve={favoriteRecord}/>
+      <section className="donate" aria-labelledby="donate-title">
+        <h2 id="donate-title">Support the Internet Archive</h2>
+        <p>These tapes come from the Internet Archive, a nonprofit library that relies on donations. If you enjoy them, please consider giving to the Internet Archive. Your money goes straight there. Dedhed and SUBCULT get none of it.</p>
+        <a className="key primary" href="https://archive.org/donate/" target="_blank" rel="noreferrer">Donate to the Internet Archive ↗</a>
+      </section>
       <footer className="footer">Labelled in pencil where we weren&apos;t sure.<span>Source credits stay with every tape.</span></footer>
       {import.meta.env.VITE_DEDHED_AUDIENCE === 'public' && <section aria-label="Trading policy" className="intro">
         <div><h2>Keep the tapes free.</h2><p>This is a free, noncommercial audience-recording library. No advertising, paid access, sale of listener data, or commercial promotion funds this site. Copyright belongs to the performers, writers and publishers. We respect their rights and remove access when permission is withdrawn.</p>
